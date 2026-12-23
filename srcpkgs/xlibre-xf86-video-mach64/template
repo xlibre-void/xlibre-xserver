@@ -3,13 +3,13 @@
 pkgname=xlibre-xf86-video-mach64
 _pkgname=xf86-video-mach64
 version=25.0.0
-revision=1
+revision=2
 archs="i686* x86_64*" # должен собиратся ,но несобирается (отключено для кроскомпиляции)
 build_style=gnu-configure
 configure_args="--prefix=/usr"
 hostmakedepends="pkg-config xlibre-xserver-devel xorg-util-macros autoconf automake libtool git gawk"
 makedepends="xlibre-xserver-devel xorgproto fakeroot gawk pkgconf libdrm-devel"
-depends="virtual?xserver-abi-video-25_1"
+depends="virtual?xserver-abi-video-28_1"
 short_desc="XLibre fork of X.Org ATI Rage Pro video driver"
 maintainer="Sofiya <sofiya@v.com>"
 license="MIT"
